@@ -6,7 +6,7 @@ _Training and growth_
 * Identify team member skill-gaps
 * Identify mentoring needs 
 * Manage program to uplift team member skill-set
-* constant monitoring of individual growth plans and career progression plans across the board
+* constant monitoring of individual growth plans and career progression plans
 
 # Quality
 _Code quality_
