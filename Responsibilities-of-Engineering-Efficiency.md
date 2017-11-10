@@ -1,6 +1,6 @@
 # People
 _Productivity_
-* Mix quantity vs quality and identity the real picture on the ground
+* Mix quantity vs quality and identify the real picture on the ground
 
 _Training and growth_
 * Identify team member skill-gaps
