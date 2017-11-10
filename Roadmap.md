@@ -14,10 +14,11 @@ _Code quality_
 * Measure code quality of each product and escalate quality concerns
 * Governance model for code quality
 
-_Processes_
-## Release process
+# Processes
+_Release process_
 universal visibility of ongoing releases, people involved, progress made and pending backlogs
-## Product roadmap
+
+_Product roadmap_
 universal roadmap visibility and mapping into ongoing releases
 
 # Operations
