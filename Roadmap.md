@@ -16,10 +16,10 @@ _Code quality_
 
 # Processes
 _Release process_
-universal visibility of ongoing releases, people involved, progress made and pending backlogs
+* universal visibility of ongoing releases, people involved, progress made and pending backlogs
 
 _Product roadmap_
-universal roadmap visibility and mapping into ongoing releases
+* universal roadmap visibility and mapping into ongoing releases
 
 # Operations
 _Allocations_
