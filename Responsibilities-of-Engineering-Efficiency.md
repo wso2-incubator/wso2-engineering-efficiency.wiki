@@ -1,10 +1,12 @@
 # People
 _Productivity_
-* mixing quantity vs quality and figure out the real picture on the ground
+* Mixing quantity vs quality and figure out the real picture on the ground
 * Measure productivity of engineering team members and escalate performance concerns
 
 _Training_
-* mechanism to identify training needs, mentoring needs and across the board programs to uplift skills
+* Identify training needs
+* Identify mentoring needs 
+* Manage program to uplift team skill-set
 
 _Team member growth_
 * constant monitoring of individual growth plans and career progression plans across the board
