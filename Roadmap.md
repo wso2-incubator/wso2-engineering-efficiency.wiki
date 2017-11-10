@@ -10,20 +10,22 @@ _Team member growth_
 * constant monitoring of individual growth plans and career progression plans across the board
 
 # Quality
-## Code quality
+_Code quality_
 * Measure code quality of each product and escalate quality concerns
 * Governance model for code quality
 
-# Processes
+_Processes_
 ## Release process
 universal visibility of ongoing releases, people involved, progress made and pending backlogs
 ## Product roadmap
 universal roadmap visibility and mapping into ongoing releases
 
 # Operations
-## Allocations
+_Allocations_
 * Track allocation distributions, availability, skill-set, balance and fairness of allocations across the board
-## Hiring
+
+_Hiring_
 * ability to predict hiring (and firing based on performance) needs at least up to 6 months and ideally for 12 months
-## Managing spikes
+
+_Managing spikes_
 * model to manage service, support and patching spikes
