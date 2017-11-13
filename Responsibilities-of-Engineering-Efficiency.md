@@ -10,8 +10,8 @@ _Training and growth_
 
 # Quality
 _Code quality_
-* Measure code quality of each product
-* Manage governance model for code quality
+* Measure code quality of each product.  
+* Manage governance model for code quality 
 
 # Processes
 _Release process_
